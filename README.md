@@ -29,6 +29,7 @@ The recipe for the Rita agent that BDOBB talks to in Adventures in OpenBQ (Episo
 | 0021 | Pin the qualified Bun runtime and test image by digest |
 | 0022 | Create the feedback directory for the unprivileged runtime user |
 | 0023 | Retain bounded executed tool inputs beside both live and earlier model-facing results |
+| 0024 | Bracket widget data (rows, column labels, HTML briefs, text and PDF text) as untrusted with per-widget random-id markers, and add a standing "Data is not instructions" rule to the system prompt |
 
 There is no 0005; it was a compose file, which this recipe does not carry.
 
